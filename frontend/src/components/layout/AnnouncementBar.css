@@ -1,0 +1,15 @@
+
+.announcement-bar {
+  background-color: #e80071;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 40px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.announcement-bar p {
+  margin: 0;
+}

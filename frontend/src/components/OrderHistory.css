@@ -1,0 +1,265 @@
+
+.order-history {
+  padding: 45px 6% 65px;
+  min-height: 70vh;
+  background: #fff8fa;
+}
+
+/* PAGE HEADING */
+
+.order-history-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.orders-tagline {
+  color: #e91e63;
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+}
+
+.order-history-heading h1 {
+  color: #29232a;
+  font-size: 32px;
+  margin: 0 0 10px;
+}
+
+.order-history-heading > p:last-child {
+  color: #999;
+  font-size: 14px;
+}
+
+/* ORDERS CONTAINER */
+
+.orders-container {
+  max-width: 850px;
+  margin: auto;
+}
+
+/* ORDER CARD */
+
+.order-card {
+  background: white;
+  padding: 25px;
+  margin: 22px auto;
+  border: 1px solid #f1e1e8;
+  border-radius: 15px;
+  box-shadow: 0 4px 16px rgba(60, 30, 45, 0.05);
+  transition: transform 0.2s ease;
+}
+
+.order-card:hover {
+  transform: translateY(-3px);
+}
+
+/* CARD HEADER */
+
+.order-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #f2e7ec;
+}
+
+.order-label {
+  color: #999;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.order-card-header h3 {
+  color: #d81b60;
+  font-size: 13px;
+  margin: 7px 0 0;
+  overflow-wrap: anywhere;
+}
+
+/* STATUS */
+
+.order-status {
+  padding: 7px 13px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+  background: #e8f8ee;
+  color: #219653;
+}
+
+.order-status.cancelled {
+  background: #fff0f0;
+  color: #d64545;
+}
+
+/* DATE */
+
+.order-date {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 17px 0;
+  color: #888;
+  font-size: 12px;
+}
+
+.order-date strong {
+  color: #44363e;
+}
+
+/* PRODUCTS */
+
+.order-products {
+  background: #fffafd;
+  padding: 17px;
+  border-radius: 10px;
+}
+
+.order-products h4 {
+  color: #29232a;
+  font-size: 13px;
+  margin: 0 0 15px;
+}
+
+.order-product {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  color: #665861;
+  font-size: 12px;
+  margin: 12px 0;
+}
+
+.order-product strong {
+  color: #d81b60;
+  white-space: nowrap;
+}
+
+/* CARD FOOTER */
+
+.order-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.order-card-footer span {
+  color: #999;
+  font-size: 11px;
+}
+
+.order-card-footer h3 {
+  color: #d81b60;
+  font-size: 21px;
+  margin: 5px 0 0;
+}
+
+/* CANCEL BUTTON */
+
+.cancel-order-button {
+  padding: 10px 17px;
+  background: white;
+  color: #d64545;
+  border: 1px solid #e9b5b5;
+  border-radius: 22px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.cancel-order-button:hover {
+  background: #fff0f0;
+}
+
+/* EMPTY ORDERS */
+
+.empty-orders {
+  max-width: 450px;
+  margin: 40px auto;
+  padding: 40px 25px;
+  background: white;
+  border: 1px solid #f1e1e8;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.empty-orders-icon {
+  font-size: 45px;
+  color: #e91e63;
+  margin-bottom: 15px;
+}
+
+.empty-orders h2 {
+  color: #29232a;
+  font-size: 21px;
+}
+
+.empty-orders p {
+  color: #999;
+  font-size: 13px;
+  margin: 12px 0 22px;
+}
+
+.empty-orders button {
+  padding: 12px 20px;
+  background: #e91e63;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+/* BACK BUTTON */
+
+.orders-back-button {
+  display: block;
+  margin: 30px auto 0;
+  padding: 12px 21px;
+  background: white;
+  color: #d81b60;
+  border: 1px solid #edcbd8;
+  border-radius: 25px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.orders-back-button:hover {
+  background: #fff0f5;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 550px) {
+  .order-history {
+    padding: 30px 15px 45px;
+  }
+
+  .order-history-heading h1 {
+    font-size: 27px;
+  }
+
+  .order-card {
+    padding: 18px;
+  }
+
+  .order-card-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .cancel-order-button {
+    width: 100%;
+  }
+
+  .order-card-header {
+    align-items: flex-start;
+  }
+}

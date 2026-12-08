@@ -8,6 +8,17 @@ Users can browse beauty products, add items to their cart or wishlist, place ord
 
 I built this project using React, Node.js, Express, and MongoDB.
 
+## Live Demo
+
+- [Visit ZEYA](https://zeya-lyart.vercel.app/)
+- [Backend API](https://zeya-backend-4i7m.onrender.com/)
+
+The frontend is deployed on Vercel, the backend is hosted
+on Render, and MongoDB Atlas is used as the cloud database.
+
+The backend may take a little time to respond on the first
+request because it is hosted on Render's free tier.
+
 ## What ZEYA offers
 
 ### Shopping experience
